@@ -417,9 +417,13 @@ def train_classifier(
             raise RuntimeError(f'Classifier checkpoint class mapping does not match current data: {last_path}')
         stored = checkpoint.get('training_config') or {}
         for key in [
-            'epochs', 'patience', 'optimizer_name', 'scheduler_patience',
-            'seed', 'amp_enabled', 'batch_size', 'train_num_workers',
-            'val_num_workers', 'train_prefetch_factor', 'val_prefetch_factor',
+            'epochs',
+            'patience',
+            'optimizer_name',
+            'scheduler_patience',
+            'seed',
+            'amp_enabled',
+            'batch_size',
         ]:
             if key in stored and stored[key] != training_config[key]:
                 raise RuntimeError(
