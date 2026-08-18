@@ -1,0 +1,23 @@
+models:
+  yolo11n-seg.pt:
+    family: YOLO11
+    size: nano
+  yolo11s-seg.pt:
+    family: YOLO11
+    size: small
+  yolo26n-seg.pt:
+    family: YOLO26
+    size: nano
+  yolo26s-seg.pt:
+    family: YOLO26
+    size: small
+
+# Experimental sequence:
+# 1) Notebook 5 compares these official/unmodified baselines with 5-fold CV.
+# 2) Notebook 05B modifies ONLY the CV-winning baseline architecture by replacing
+#    the two PAN/neck stride-2 Conv blocks with LDConv and inserting ACmix immediately
+#    before the second LDConv.
+# 3) Baseline winner vs modified winner is compared under the same folds/seeds and
+#    training protocol before the permanent fixed test is used.
+# The modified model is an INSTAHAM adaptation; it is NOT named EcoSegLite and does
+# not replace the backbone with ShuffleNetV2.

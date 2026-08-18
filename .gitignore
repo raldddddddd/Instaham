@@ -1,0 +1,33 @@
+@"
+# Raw / downloadable datasets
+data/raw/
+datasets/
+dataset/
+raw_data/
+downloads/
+
+# Regenerable prepared datasets
+artifacts/yolo_dataset/
+
+# Jupyter / Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.cache
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore

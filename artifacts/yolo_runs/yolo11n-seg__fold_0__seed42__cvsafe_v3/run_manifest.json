@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-08-10T09:39:55.893483+00:00",
+  "task": "segmentation_cv",
+  "model": "yolo11n-seg.pt",
+  "seed": 42,
+  "config": {
+    "models": [
+      "yolo11n-seg.pt",
+      "yolo11s-seg.pt",
+      "yolo26n-seg.pt",
+      "yolo26s-seg.pt"
+    ],
+    "image_size": 640,
+    "epochs": 200,
+    "batch_size": 8,
+    "optimizer": "Adam",
+    "learning_rate": 0.01,
+    "patience": 30,
+    "seeds": [
+      42
+    ],
+    "cache": "disk",
+    "modification": {
+      "enabled": true,
+      "ldconv_num_param": 5,
+      "acmix_kernel_att": 7,
+      "acmix_heads": 4,
+      "acmix_kernel_conv": 3
+    },
+    "workers": 4,
+    "lr_schedule": {
+      "name": "step",
+      "step_size_epochs": 50,
+      "gamma": 0.1,
+      "warmup_epochs": 0.0
+    },
+    "amp": true,
+    "protocol_version": "cv_selection_final_fixed_v3"
+  },
+  "dataset_manifest": "C:\\instaham\\artifacts\\manifests\\segmentation_evaluation_manifest_fold_0.csv",
+  "notes": []
+}

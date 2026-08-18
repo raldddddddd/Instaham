@@ -1,0 +1,205 @@
+{
+  "accuracy": 0.8377787494534324,
+  "macro_precision": 0.8373040275216498,
+  "macro_recall": 0.8389786866182458,
+  "macro_f1": 0.8370665832951971,
+  "weighted_f1": 0.8358798746199103,
+  "confusion_matrix": [
+    [
+      208,
+      0,
+      1,
+      0,
+      3,
+      1,
+      0,
+      2,
+      1,
+      1
+    ],
+    [
+      0,
+      198,
+      3,
+      1,
+      4,
+      1,
+      1,
+      11,
+      7,
+      3
+    ],
+    [
+      0,
+      7,
+      155,
+      0,
+      26,
+      1,
+      0,
+      21,
+      16,
+      1
+    ],
+    [
+      0,
+      4,
+      0,
+      207,
+      1,
+      5,
+      0,
+      0,
+      0,
+      16
+    ],
+    [
+      8,
+      11,
+      9,
+      3,
+      175,
+      9,
+      3,
+      7,
+      4,
+      0
+    ],
+    [
+      0,
+      3,
+      4,
+      18,
+      0,
+      186,
+      11,
+      5,
+      5,
+      1
+    ],
+    [
+      0,
+      2,
+      0,
+      1,
+      1,
+      9,
+      206,
+      4,
+      0,
+      2
+    ],
+    [
+      0,
+      11,
+      20,
+      5,
+      13,
+      10,
+      7,
+      163,
+      9,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      2,
+      0,
+      1,
+      0,
+      2,
+      219,
+      3
+    ],
+    [
+      0,
+      4,
+      1,
+      12,
+      0,
+      4,
+      3,
+      1,
+      1,
+      199
+    ]
+  ],
+  "classification_report": {
+    "Healthy": {
+      "precision": 0.9629629629629629,
+      "recall": 0.9585253456221198,
+      "f1-score": 0.9607390300230947,
+      "support": 217.0
+    },
+    "Infected_Bacterial_Erysipelas": {
+      "precision": 0.825,
+      "recall": 0.8646288209606987,
+      "f1-score": 0.8443496801705757,
+      "support": 229.0
+    },
+    "Infected_Bacterial_Greasy_Pig_Disease": {
+      "precision": 0.7868020304568528,
+      "recall": 0.6828193832599119,
+      "f1-score": 0.7311320754716981,
+      "support": 227.0
+    },
+    "Infected_Environmental_Dermatitis": {
+      "precision": 0.8313253012048193,
+      "recall": 0.8884120171673819,
+      "f1-score": 0.8589211618257261,
+      "support": 233.0
+    },
+    "Infected_Environmental_Sunburn": {
+      "precision": 0.7847533632286996,
+      "recall": 0.7641921397379913,
+      "f1-score": 0.7743362831858407,
+      "support": 229.0
+    },
+    "Infected_Fungal_Pityriasis_Rosea": {
+      "precision": 0.8193832599118943,
+      "recall": 0.7982832618025751,
+      "f1-score": 0.808695652173913,
+      "support": 233.0
+    },
+    "Infected_Fungal_Ringworm": {
+      "precision": 0.8917748917748918,
+      "recall": 0.9155555555555556,
+      "f1-score": 0.9035087719298246,
+      "support": 225.0
+    },
+    "Infected_Parasitic_Mange": {
+      "precision": 0.7546296296296297,
+      "recall": 0.6848739495798319,
+      "f1-score": 0.7180616740088106,
+      "support": 238.0
+    },
+    "Infected_Viral_Foot_and_Mouth_Disease": {
+      "precision": 0.8358778625954199,
+      "recall": 0.948051948051948,
+      "f1-score": 0.8884381338742393,
+      "support": 231.0
+    },
+    "Infected_Viral_Swinepox": {
+      "precision": 0.8805309734513275,
+      "recall": 0.8844444444444445,
+      "f1-score": 0.8824833702882483,
+      "support": 225.0
+    },
+    "accuracy": 0.8377787494534324,
+    "macro avg": {
+      "precision": 0.8373040275216498,
+      "recall": 0.8389786866182458,
+      "f1-score": 0.8370665832951971,
+      "support": 2287.0
+    },
+    "weighted avg": {
+      "precision": 0.8361495831147915,
+      "recall": 0.8377787494534324,
+      "f1-score": 0.8358798746199103,
+      "support": 2287.0
+    }
+  },
+  "macro_roc_auc_ovr": 0.9736462775110795
+}

@@ -1,0 +1,18 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "torch": "2.13.0+cu130",
+    "torchvision": "0.28.0+cu130",
+    "ultralytics": "8.4.117",
+    "timm": "1.0.28",
+    "xgboost": "3.4.0",
+    "sklearn": "1.9.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "cv2": "5.0.0"
+  },
+  "cuda_available": true,
+  "cuda_device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "mps_available": false
+}

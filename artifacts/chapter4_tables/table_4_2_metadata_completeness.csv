@@ -1,0 +1,12 @@
+dataset,field,available_count,availability_percent
+PIGRGB-Weight,pig_id,0,0.0
+PIGRGB-Weight,weight_kg,12972,100.0
+PIGRGB-Weight,mask_path,3394,26.16404563675609
+PigLife,growth_stage,2130,100.0
+PigLife,vision_condition,360,16.901408450704224
+PigLife,environment_condition,618,29.014084507042252
+PoracPig,pig_id,0,0.0
+PoracPig,farm_id,0,0.0
+PoracPig,breed,0,0.0
+PoracPig,view_label,0,0.0
+PoracPig,actual_weight_kg,108,91.52542372881356

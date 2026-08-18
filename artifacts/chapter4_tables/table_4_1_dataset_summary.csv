@@ -1,0 +1,5 @@
+dataset,retained_images,independent_groups,train,validation,test,external
+PIGRGB-Weight,12972,124,7734,2607,2631,0
+PigLife,2130,38,1282,427,421,0
+Pig Skin Disease,14292,3935,8574,2859,2859,0
+PoracPig,118,16,0,0,0,118

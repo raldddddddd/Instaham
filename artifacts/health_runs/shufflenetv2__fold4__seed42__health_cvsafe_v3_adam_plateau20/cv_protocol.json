@@ -1,0 +1,8 @@
+{
+  "protocol_version": "health_cvsafe_v3_adam_plateau20",
+  "fold": 4,
+  "seed": 42,
+  "train_rows": 9147,
+  "validation_rows": 2286,
+  "permanent_test_rows_used": 0
+}

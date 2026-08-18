@@ -1,0 +1,2 @@
+architecture,display_name,seed,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,macro_roc_auc_ovr,checkpoint
+ghostnetv3,GhostNetV3 1.0x,42,0.9285206258890469,0.9303645515973595,0.9286693043163042,0.928951043445877,0.9286785392164227,0.9943818129851723,/content/drive/MyDrive/artifacts/health_final/ghostnetv3__seed42__final_fixed__health_cvsafe_v3_adam_plateau20/best.pt

@@ -1,0 +1,121 @@
+project:
+  name: INSTAHAM Training Pipeline
+  seed: 42
+  artifacts_root: artifacts
+  metadata_root: metadata
+datasets:
+  pigrgb:
+    root: data/raw/PIGRGB-Weight
+  piglife:
+    root: data/raw/PigLife
+    train_json: data/raw/PigLife/Image/pig_coco_train.json
+    test_json: data/raw/PigLife/Image/pig_coco_test.json
+    train_images: data/raw/PigLife/Image/train
+    test_images: data/raw/PigLife/Image/test
+    names_dir: data/raw/PigLife/Names
+  health:
+    root: data/raw/PigSkinDisease
+  porac:
+    root: data/raw/Porac Pig Dataset
+splits:
+  n_folds: 5
+  fixed_test_fold: 0
+  fixed_val_fold: 1
+view_model:
+  architecture: mobilenetv4
+  image_size: 224
+  epochs: 80
+  batch_size: 32
+  learning_rate: 0.0001
+  patience: 12
+health_models:
+  architectures:
+  - mobilenetv4
+  - shufflenetv2
+  - ghostnetv3
+  image_size: 224
+  epochs: 150
+  batch_size: 32
+  learning_rate: 0.0001
+  patience: 40
+  seeds:
+  - 42
+  optimizer: Adam
+  scheduler:
+    name: ReduceLROnPlateau
+    factor: 0.5
+    patience: 20
+yolo:
+  models:
+  - yolo11n-seg.pt
+  - yolo11s-seg.pt
+  - yolo26n-seg.pt
+  - yolo26s-seg.pt
+  image_size: 640
+  epochs: 200
+  batch_size: 8
+  optimizer: Adam
+  learning_rate: 0.01
+  patience: 30
+  seeds:
+  - 42
+  cache: disk
+  modification:
+    enabled: true
+    ldconv_num_param: 5
+    acmix_kernel_att: 7
+    acmix_heads: 4
+    acmix_kernel_conv: 3
+  workers: 2
+  lr_schedule:
+    name: step
+    step_size_epochs: 50
+    gamma: 0.1
+    warmup_epochs: 0.0
+weight_features:
+  names:
+  - RA
+  - LC
+  - BL
+  - BW
+  - E
+  pigrgb_feature_space: fixed_camera_pixels
+  porac_feature_space: physical_cm
+  pigrgb_camera_height_masked_m: 1.78
+  pigrgb_camera_height_rgb_m: 1.88
+  appendage_method_experiment:
+    enabled: true
+    methods:
+    - ji_duan_adaptive_opening
+    - pca_torso_envelope_v2
+    selection_primary: mae
+    ji_duan_adaptive_opening:
+      area_divisor: 1000.0
+      second_kernel_factor: 0.5
+      minimum_kernel: 3
+      minimum_retained_fraction: 0.2
+      structuring_element: ellipse
+evaluation:
+  confidence_thresholds:
+  - 0.5
+  - 0.6
+  - 0.7
+  - 0.8
+  profile_warmup_runs: 20
+  profile_timed_runs: 100
+  health_robustness_conditions:
+  - clean
+  - dark
+  - bright
+  - blur
+  - jpeg
+  selection:
+    segmentation_primary: mask_map50_95_mean
+    health_primary: macro_f1_mean
+    weight_primary: mae
+    prefer_pareto_frontier: true
+    note: Colab latency is a feasibility indicator, not mobile-device latency.
+runtime:
+  device: auto
+  num_workers: 4
+  amp: auto
